@@ -1,0 +1,28 @@
+# build output
+build/
+dist/
+dist-next/
+*.spec.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# the phone app has its own repository (Schatzmon1/LorHealth)
+mobile/
+
+# personal data never belongs here: databases, phone files, reports, backups
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.lhp
+!tests/data/phone_export_sample.lhp
+*.pdf
+backups/
+
+# editor settings
+.idea/

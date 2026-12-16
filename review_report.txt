@@ -1,0 +1,35 @@
+# review gate output — 2026-11-14T14:38:09Z · Linux 6.18.15 · python 3.12.3 · sqlite 3.45.1
+
+
+Personal Health — review gate · python 3.12.3 · sqlite 3.45.1
+================================================================================================
+
+SUITE
+  [PASS] pytest
+         222 passed, 0 failed, 0 error(s), 0 skipped
+
+LOCALITY
+  [PASS] no network imports outside guard
+         0 forbidden imports
+  [PASS] runtime egress blocked
+         3/3 blocked: dns getaddrinfo in 0ms, tcp create_connection in 0ms, tcp connect_ex in 0ms
+
+SCHEMA
+  [PASS] invariant tripwires
+         31/31 aborted as designed
+
+MIGRATION
+  [PASS] v1 database upgrades to current
+         version 3, 16 tables, 1 event + 1 provenance row preserved, safety copy present
+
+REPORT
+  [PASS] PDF honours the section selection
+         5/5 checks
+
+TOKENS
+  [WARN] no colour literals outside theme.py
+         6 literal(s): timeline.py:24 "#0b5f52"; timeline.py:24 "#2c5f9e"; timeline.py:24 "#8c2f39"; timeline.py:25 "#6b4c9e"; timeline.py:25 "#4a5a68"; timeline.py:25 "#4a5a68"
+
+================================================================================================
+GATE PASSED  ·  7 checks  ·  1 warning(s)  ·  55.5s
+Warnings are recorded defects, not passes: tokens/no colour literals outside theme.py
